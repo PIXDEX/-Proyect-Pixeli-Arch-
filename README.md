@@ -1,1 +1,3 @@
-# -Proyect-Pixeli-Arch-
+# ¬Proyect Pixeli Arch¬
+Pixeli Arch es un sistema operativo independiente no instalable por ahora, esta basado en Arch.
+No more info......
